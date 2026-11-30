@@ -66,6 +66,23 @@ const tools = computed<ToolCategory[]>(() => [
             </template>
           </div>
           <div mt-2>
+            <i18n-t keypath="home.footer.attribution" tag="span">
+              <template #project>
+                <a
+                  href="https://github.com/CorentinTh/it-tools"
+                  target="_blank"
+                  rel="noopener"
+                  class="footer-link"
+                  data-test-id="upstream-link"
+                >CorentinTh/it-tools</a>
+              </template>
+            </i18n-t>
+          </div>
+          <div mt-1>
+            {{ $t('home.footer.contactLabel') }}
+            <a href="mailto:service@heitang.info" class="footer-link" data-test-id="contact-email">service@heitang.info</a>
+          </div>
+          <div mt-2>
             <RouterLink to="/privacy" class="footer-link" data-test-id="privacy-link">
               {{ $t('privacy.title') }}
             </RouterLink>

@@ -27,6 +27,9 @@ home:
     darkMode: 'Modo Escuro'
     lightMode: 'Modo Claro'
     mode: 'Trocar modo escuro/claro'
+  footer:
+    attribution: 'Based on {project}, licensed under GPL-3.0.'
+    contactLabel: 'Contact'
 about:
   content: >
     # Sobre o IT-Tools
