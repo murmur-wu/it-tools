@@ -1,0 +1,4 @@
+home:
+  footer:
+    attribution: '{project} を基に拡張しています。ライセンスは GPL-3.0 です。'
+    contactLabel: 'お問い合わせ'

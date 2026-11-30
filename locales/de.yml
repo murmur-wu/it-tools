@@ -34,6 +34,9 @@ home:
     darkMode: Dunkelmodus
     lightMode: Hellmodus
     mode: Wechseln zwischen dunklem/hellem Modus
+  footer:
+    attribution: 'Based on {project}, licensed under GPL-3.0.'
+    contactLabel: 'Contact'
 about:
   content: >
     # Über IT-Tools

@@ -27,6 +27,9 @@ home:
     darkMode: 'Chế độ tối'
     lightMode: 'Chế độ sáng'
     mode: 'Chuyển đổi chế độ tối/sáng'
+  footer:
+    attribution: 'Based on {project}, licensed under GPL-3.0.'
+    contactLabel: 'Contact'
 about:
   content: >
     # Về IT-Tools

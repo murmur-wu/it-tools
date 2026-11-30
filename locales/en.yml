@@ -29,6 +29,9 @@ home:
     darkMode: 'Dark mode'
     lightMode: 'Light mode'
     mode: 'Toggle dark/light mode'
+  footer:
+    attribution: 'Based on {project}, licensed under GPL-3.0.'
+    contactLabel: 'Contact'
 about:
   content: >
     # About IT-Tools

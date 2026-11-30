@@ -29,6 +29,9 @@ home:
     darkMode: '深色模式'
     lightMode: '浅色模式'
     mode: '颜色模式'
+  footer:
+    attribution: '基于 {project} 延伸开发，授权为 GPL-3.0。'
+    contactLabel: '联络信箱'
 about:
   content: >
     # 关于 IT-Tools
